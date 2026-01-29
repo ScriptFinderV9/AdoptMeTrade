@@ -56,7 +56,7 @@ PromoText.RichText = true
 PromoText.Text = [[
     <font color="rgb(255,0,0)">SUB</font>  
     <font color="rgb(255,255,255)">TO</font>  
-    <font color="rgb(255,165,0)">SHXDRAG</font>  
+    <font color="rgb(255,165,0)">SCRIPTFINDERV9</font>  
     <font color="rgb(255,0,0)">ON YT</font>  
 ]]
 
@@ -153,7 +153,7 @@ title.TextXAlignment = Enum.TextXAlignment.Center
 
 -- Subtitle
 local subtitle = Instance.new("TextLabel", frame)
-subtitle.Text = "made by shxdrag"
+subtitle.Text = "made by scriptfinderv9"
 subtitle.Size = UDim2.new(1, 0, 0, 20)
 subtitle.Position = UDim2.new(0, 0, 0, 30)
 subtitle.BackgroundTransparency = 1
